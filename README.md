@@ -13,6 +13,5 @@
 You'll usually find me playing poker or chess, lifting, or in the kitchen trying a new style of pasta.
 
 **Reach out**
-
 * **LinkedIn:** [in/hankshih8962](https://www.linkedin.com/in/hankshih8962)
 * **Email:** [hshih8989@gmail.com](mailto:hshih8989@gmail.com)
