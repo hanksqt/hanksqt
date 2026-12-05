@@ -1,6 +1,6 @@
 ## Hi there, I'm Hank
 
-**Some about me:**
+**Some About Me:**
 
 * Back at **Shared Services Canada** in a casual IT role
 * Former Firewall Engineer @ **Zero One Technology** in Taipei, deploying Palo Alto firewalls on client sites
