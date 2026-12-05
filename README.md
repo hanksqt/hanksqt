@@ -2,7 +2,7 @@
 
 **Some About Me:**
 
-* Back at **Shared Services Canada** in a casual IT role
+* Back at **Shared Services Canada** in a IT Support Analyst role
 * Former Firewall Engineer @ **Zero One Technology** in Taipei, deploying Palo Alto firewalls on client sites
 * Final year B.I.T. Network Technology student @ **Carleton University** and **Algonquin College**, graduating 2027
 * Holder of a Government of Canada Reliability security clearance
